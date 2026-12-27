@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test İşaretle"
+  short_description: "PDF testlerini kendi kalem tarzınla işaretle ve kontrol et"
+  default_prompt: "$test-isaretle ile bu kitaptaki boş soruları benim tarzımda doldur, yanlışları zor sorulara dağıt ve ayrı bir PDF olarak teslim et."

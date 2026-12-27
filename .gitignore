@@ -1,0 +1,10 @@
+*.pdf
+*.PDF
+*plan*.json
+*key*.txt
+__pycache__/
+*.py[cod]
+.venv/
+.env
+work/
+outputs/
